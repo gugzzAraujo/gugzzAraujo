@@ -1,16 +1,19 @@
-## Hi there 👋
+### Olá! Eu sou o Gustavo Araujo 👋
 
-<!--
-**gugzzAraujo/gugzzAraujo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou um Desenvolvedor apaixonado por resolver problemas reais através da tecnologia. Atualmente focado no ecossistema **.NET (C# e WPF)**, busco sempre unir automação, integração de APIs e Inteligência Artificial para criar ferramentas que otimizam processos e escalam resultados.
 
-Here are some ideas to get you started:
+- 🎓 Estudante de Desenvolvimento de Sistemas no SENAC.
+- 🚀 Criador do **InstaCurator**, uma automação desktop com IA que reduziu meu tempo de curadoria de conteúdo em mais de 60%.
+- 💡 Buscando minha primeira oportunidade como Desenvolvedor Júnior para contribuir com código limpo e soluções eficientes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tecnologias que mais utilizo:
+- **Linguagens & Frameworks:** C#, .NET, WPF
+- **Arquitetura & Ferramentas:** Integração de APIs REST, Git/GitHub, Manipulação de JSON
+- **Explorando:** Integração com LLMs (IA) e Processamento Dinâmico de Imagens
+
+---
+
+📫 **Como me encontrar:**
+- [LinkedIn](https://www.linkedin.com/in/gustavo-araujo-164490374/)
